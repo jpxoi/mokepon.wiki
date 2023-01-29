@@ -1,5 +1,5 @@
-## Index.js
-This code is a server-side JavaScript code using the Express framework. The code starts by requiring the Express and Cors packages, creating an instance of Express, and setting up middleware to use JSON and serve static files.
+## NodeJS Implementation
+The main branch includes an index.js file. This code is a server-side JavaScript code using the Express framework. The code starts by requiring the Express and Cors packages, creating an instance of Express, and setting up middleware to use JSON and serve static files.
 
 A player array is declared, which will store instances of the Player class, which has id, mokepon, x, y, and attacks properties. The 
 
