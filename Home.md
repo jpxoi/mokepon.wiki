@@ -47,10 +47,39 @@
 * desiredHeight - The desired height of the map canvas
 * mapWidth - The width of the map canvas, limited to 350 pixels
 
-The code sets the width and height of the map canvas, and loads the mapBackground image for use as the canvas's background. The desired height is calculated based on the mapWidth value. The width is limited to 350 pixels.
+This section sets up a 2D rendering context for a canvas element on an HTML page, using the map.getContext('2d') method. The context is stored in the canvas variable.
+
+The script also declares an interval, a background image for the map, and some variables for controlling the height and width of the canvas.
+
+The background image is loaded from a file 'assets/img/webp/mokemap.webp' and stored in the mapBackground variable. The desired height of the canvas is then calculated based on the width and aspect ratio of the background image.
+
+The width of the canvas is set to either window.innerWidth - 20 or maxMapWidth (350), whichever is smaller. The height of the canvas is set to desiredHeight.
+
+Finally, the width and height of the canvas are set to the calculated values using the map.width and map.height properties.
+
+## Mokepones
+A Mokepon is a custom object type representing a mythical creature with various attributes, such as name, image, number of lives, and attacks. This code defines a JavaScript script for creating and managing Mokepons. 
+
+The Mokepon class is defined using the class syntax, with a constructor method that takes several parameters for initializing a new Mokepon object. The constructor sets the following properties: name, image, lives, attacks, width, height, x and y position, mapImage, and speedX and speedY movement values.
+
+The drawMokepon method is a member of the Mokepon class, and is used to render a Mokepon on a 2D canvas context by drawing its mapImage at its x and y position, with a specified width and height.
+
+Three specific Mokepons, hipodoge, capipepo, and ratigueya, are created using the Mokepon class and its constructor.
+
+A number of attack lists, representing different types of attacks that a Mokepon can perform, are also defined. These lists are then assigned to the attacks property of each Mokepon.
+
+Finally, the Mokepons are added to an array mokepones.
+
+## Game Sequence
+* Displaying the game options to the user
+* Selecting the player's pet
+* Validating the player's pet
+* Showing the player's available attacks
+* Allowing the player to select the attacks they want to use
+* Sending the selected attacks to the server
 
 ## NodeJS Implementation
-The main branch includes an index.js file. This code is a server-side JavaScript code using the Express framework. The code starts by requiring the Express and Cors packages, creating an instance of Express, and setting up middleware to use JSON and serve static files.
+The main branch includes an index.js file. This file includes a server-side JavaScript code using the Express framework. The code starts by requiring the Express and Cors packages, creating an instance of Express, and setting up middleware to use JSON and serve static files.
 
 A player array is declared, which will store instances of the Player class, which has id, mokepon, x, y, and attacks properties. The 
 
