@@ -1,5 +1,6 @@
 The game starts with an event listener added to the `window` object that listens for the load event. When the load event is triggered, it calls the `startGame()` function to start the game.
 
+# Main Functions
 ## startGame()
 The `startGame` function is the main function that is called when the page is loaded. It sets up the game interface by hiding certain sections and displaying others, and initializing various elements such as the options for selecting pets, the map, and the attack buttons. It then calls the `joinGame` function to join the game, and the `attackSequence` function to enable the attack buttons to be clicked.
 
@@ -123,18 +124,18 @@ The `style.display` property of the `sectionRestart` element is set to `block` t
 ## restartGame()
 The `restartGame()` function is used to reload the current page, effectively restarting the game. It does this by using the `location.reload()` method, which reloads the current page from the cache or server. This function is used as a way for the player to start a new game after a previous one has finished.
 
-## Other Functions
-# random()
+# Other Functions
+## random()
 The function `random(min, max)` returns a random integer number between the `min` and `max` values. It does this by first generating a random floating-point number between 0 and 1 using the `Math.random()` method. Then, it multiplies this random number by `(max - min + 1)` to get a number in the range of `min` to `max`. Finally, it rounds down to the nearest integer using `Math.floor()`.
 
-# randomEnemyAttack()
+## randomEnemyAttack()
 This function generates a random attack for the enemy pet and adds it to the `enemyAttack` array. There are three possible attacks: "FUEGO", "AGUA", and "TIERRA". 
 
 The attack is determined by generating a random number between 0 and the length of `attacksEnemyPet` minus 1. If the random number is 0 or 1, the attack is "FUEGO". If the random number is 3 or 4, the attack is "AGUA". Otherwise, the attack is "TIERRA". Finally, the `startFight()` function is called to start the fight.
 
 This function is only used in the serverless version of this game
 
-# startFight()
+## startFight()
 This function starts the fight if the player's `playerAttack` array has 5 attacks. If `playerAttack` has 5 attacks, the `combat()` function is called to begin the fight.
 
 This function is only used in the serverless version of this game
