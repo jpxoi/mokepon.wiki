@@ -1,0 +1,1 @@
+[©](https://fsymbols.com/copyright/) 2023 Jean Paul Fernandez
