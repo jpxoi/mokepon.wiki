@@ -1,14 +1,17 @@
+This code section is responsible for displaying the MokeMap on the HTML canvas element. The code sets the width and height of the canvas based on the window's inner width and an aspect ratio calculation.
+
 ## Declared Variables
-* `canvas` - The 2D context of the map canvas element
-* `interval` - The interval for the map animation
-* `mapBackground` - The image used as the background of the map canvas
-* `desiredHeight` - The desired height of the map canvas
-* `mapWidth` - The width of the map canvas, limited to 350 pixels
+* `canvas`: This is the canvas context of the HTML5 canvas element with the id "map". The 2D rendering context provides the properties and methods necessary to draw and manipulate graphics on the canvas.
+* `interval`: This is a variable that is used to hold a setInterval() function that sets a delay for running a specified function continuously. Its use is not specified in this code, so it remains undefined.
+* `mapBackground`: This is a new instance of the Image object that is used to display an image. The source file for the image is stored at the specified URL `assets/img/webp/mokemap.webp`.
+* `desiredHeight`: This is a variable that holds the desired height of the canvas element, calculated based on the width of the window.
+* `mapWidth`: This is a variable that holds the width of the canvas element, which is equal to the inner width of the window minus 20 pixels.
+* `maxMapWidth`: This is a constant that defines the maximum width of the canvas element, set to 350 pixels.
 
-This section sets up a 2D rendering context for a canvas element on an HTML page, using the `map.getContext('2d')` method. The context is stored in the canvas variable. The script also declares an interval, a background image for the map, and some variables for controlling the height and width of the canvas.
+The code then checks if the `mapWidth` is greater than the `maxMapWidth`. If this is true, the `mapWidth` is set to `maxMapWidth`.
 
-The background image is loaded from a file `'assets/img/webp/mokemap.webp'` and stored in the `mapBackground` variable. The desired height of the canvas is then calculated based on the width and aspect ratio of the background image.
+The `desiredHeight` of the canvas element is then calculated by multiplying `mapWidth` by 600 and dividing by 800.
 
-The width of the canvas is set to either `window.innerWidth - 20` or `maxMapWidth (350)`, whichever is smaller. The height of the canvas is set to `desiredHeight`.
+Finally, the width and height of the canvas element are set to `mapWidth` and `desiredHeight`, respectively.
 
-Finally, the width and height of the canvas are set to the calculated values using the `map.width` and `map.height` properties.
+The code sets the dimensions of the canvas element, loads an image for use as the background of the canvas, and sets up an interval timer.
