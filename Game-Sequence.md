@@ -127,6 +127,8 @@ The `style.display` property of the `sectionRestart` element is set to `block` t
 The `restartGame()` function is used to reload the current page, effectively restarting the game. It does this by using the `location.reload()` method, which reloads the current page from the cache or server. This function is used as a way for the player to start a new game after a previous one has finished.
 
 # Other Functions
+These are functions that either are used multiple times and don't fit into the game sequence explained above, or functions that are not being used but are necessary for other versions of the same game.
+
 ## random()
 The function `random(min, max)` returns a random integer number between the `min` and `max` values. It does this by first generating a random floating-point number between 0 and 1 using the `Math.random()` method. Then, it multiplies this random number by `(max - min + 1)` to get a number in the range of `min` to `max`. Finally, it rounds down to the nearest integer using `Math.floor()`.
 
