@@ -21,8 +21,10 @@ The `Mokepon` class is a blueprint for creating instances of virtual creatures k
 It is a method that draws the Mokepon instance on the canvas using the canvas.drawImage method.
 
 ### Example Usage
-`const myMokepon = new Mokepon("Pikachu", "images/pikachu.png", 3, "images/map.png", 1)
+```
+const myMokepon = new Mokepon("Pikachu", "images/pikachu.png", 3, "images/map.png", 1)
 myMokepon.drawMokepon()`
+```
 
 # Implementation
 To create a new Mokepon, we use the Mokepon class using a given syntax with the necessary attributes.
@@ -30,7 +32,9 @@ To create a new Mokepon, we use the Mokepon class using a given syntax with the 
 ## Syntax
 The syntax used to create a new Mokepon is describes as follows.
 
-> let mokeponName = new Mokepon(name, imagePath, level, attackImagePath)
+```
+let mokeponName = new Mokepon(name, imagePath, level, attackImagePath)
+```
 
 `name` is the name of the Mokepon.
 `image` is the path to the Mokepon's sprite.
@@ -52,4 +56,6 @@ const attackList = [
 
 After creating the attack list, add it to Mokepon's attack list with the following syntax:
 
-> mokeponName.attacks.push(...attackList)
+```
+mokeponName.attacks.push(...attackList)
+```
