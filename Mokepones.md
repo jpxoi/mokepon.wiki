@@ -40,10 +40,12 @@ The syntax used to create a new Mokepon is describes as follows.
 ## Attack List
 To assign attacks to a Mokepon, create an array of attack objects with the following structure:
 
-> const attackList = [
->     {name: 'attackName', id: 'button-id'},
->     ...
-> ]
+```
+const attackList = [
+    {name: 'attackName', id: 'button-id'},
+    ...
+]
+```
 
 * `attackName` is the name of the attack.
 * `id` is the id of the corresponding button for the attack.
