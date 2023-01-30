@@ -23,3 +23,31 @@ It is a method that draws the Mokepon instance on the canvas using the canvas.dr
 ### Example Usage
 `const myMokepon = new Mokepon("Pikachu", "images/pikachu.png", 3, "images/map.png", 1)
 myMokepon.drawMokepon()`
+
+# Implementation
+To create a new Mokepon, we use the Mokepon class using a given syntax with the necessary attributes.
+
+## Syntax
+The syntax used to create a new Mokepon is describes as follows.
+
+> let mokeponName = new Mokepon(name, imagePath, level, attackImagePath)
+
+`name` is the name of the Mokepon.
+`image` is the path to the Mokepon's sprite.
+`lives` represent the starting lives of the Mokepon.
+`mapImage` is the path to the image of the Mokepon's attack animation.
+
+## Attack List
+To assign attacks to a Mokepon, create an array of attack objects with the following structure:
+
+> const attackList = [
+>     {name: 'attackName', id: 'button-id'},
+>     ...
+> ]
+
+* `attackName` is the name of the attack.
+* `id` is the id of the corresponding button for the attack.
+
+After creating the attack list, add it to Mokepon's attack list with the following syntax:
+
+> mokeponName.attacks.push(...attackList)
