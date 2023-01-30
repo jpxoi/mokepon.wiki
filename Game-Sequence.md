@@ -1,6 +1,8 @@
 The game starts with an event listener added to the `window` object that listens for the load event. When the load event is triggered, it calls the `startGame()` function to start the game.
 
 # Main Functions
+The main functions are the core of the game and are used in both, serverless and multiplayer versions of the game.
+
 ## startGame()
 The `startGame` function is the main function that is called when the page is loaded. It sets up the game interface by hiding certain sections and displaying others, and initializing various elements such as the options for selecting pets, the map, and the attack buttons. It then calls the `joinGame` function to join the game, and the `attackSequence` function to enable the attack buttons to be clicked.
 
