@@ -1,18 +1,3 @@
-# Mokepones
-A Mokepon is a custom object type representing a mythical creature with various attributes. This code defines a JavaScript script for creating and managing Mokepons. 
-
-The `Mokepon` class is defined using the class syntax, with a constructor method that takes several parameters for initializing a new Mokepon object. The constructor sets the following properties: `name`, `image`, `lives`, `attacks`, `width`, `height`, `x` and `y` position, `mapImage`, and `speedX` and `speedY` movement values.
-
-Three specific Mokepons, `hipodoge`, `capipepo`, and `ratigueya`, are created using the `Mokepon` class and its constructor.
-
-A number of attack lists, representing different types of attacks that a Mokepon can perform, are also defined. These lists are then assigned to the `attacks` property of each Mokepon.
-
-Finally, the Mokepons are added to an array `mokepones`.
-
-## drawMokepon()
-The `drawMokepon` method is a member of the `Mokepon` class, and is used to render a Mokepon on a 2D canvas context by drawing its `mapImage` at its `x` and `y` position, with a specified width and height.
-
-# Functions
 The game starts with an event listener added to the `window` object that listens for the load event. When the load event is triggered, it calls the `startGame()` function to start the game.
 
 ## startGame()
