@@ -59,3 +59,44 @@ After creating the attack list, add it to Mokepon's attack list with the followi
 ```
 mokeponName.attacks.push(...attackList)
 ```
+
+## Example
+In the code below, three Mokepons are created: Hipodoge, Capipepo, and Ratigueya. Attack lists are created for each Mokepon and added to their corresponding Mokepon object.
+
+```
+let hipodoge = new Mokepon('Hipodoge', 'assets/img/webp/mokepon_hipodoge.webp', 5, 'assets/img/webp/hipodoge.webp')
+let capipepo = new Mokepon('Capipepo', 'assets/img/webp/mokepon_capipepo.webp', 5, 'assets/img/webp/capipepo.webp')
+let ratigueya = new Mokepon('Ratigueya', 'assets/img/webp/mokepon_ratigueya.webp', 5, 'assets/img/webp/ratigueya.webp')
+
+const hipodogeAttacks = [
+    {name: '💧', id: 'button-water'},
+    {name: '💧', id: 'button-water'},
+    {name: '💧', id: 'button-water'},
+    {name: '🔥', id: 'button-fire'},
+    {name: '🪨', id: 'button-earth'}
+]
+
+const capipepoAttacks = [
+    {name: '🪨', id: 'button-earth'},
+    {name: '🪨', id: 'button-earth'},
+    {name: '🪨', id: 'button-earth'},
+    {name: '💧', id: 'button-water'},
+    {name: '🔥', id: 'button-fire'}
+]
+
+const ratigueyaAttacks = [
+    {name: '🔥', id: 'button-fire'},
+    {name: '🔥', id: 'button-fire'},
+    {name: '🔥', id: 'button-fire'},
+    {name: '💧', id: 'button-water'},
+    {name: '🪨', id: 'button-earth'}
+]
+
+hipodoge.attacks.push(...hipodogeAttacks)
+
+capipepo.attacks.push(...capipepoAttacks)
+
+ratigueya.attacks.push(...ratigueyaAttacks)
+
+mokepones.push(hipodoge, capipepo, ratigueya)
+```
