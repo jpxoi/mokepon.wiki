@@ -1,6 +1,6 @@
 The javascript code initializes declaring a bunch of variables and constants, which are specified below.
 
-## DOM Elements
+# DOM Elements
 * `sectionRestart` - The restart section element in the HTML file
 * `sectionSelectAttack` - The select attack section element in the HTML file
 * `petSelectButton` - The button for selecting a pet element in the HTML file
@@ -18,7 +18,7 @@ The javascript code initializes declaring a bunch of variables and constants, wh
 * `sectionViewMap` - The view map section element in the HTML file
 * `map` - The map canvas element in the HTML file
 
-## Variables
+# Variables
 * `playerid` - The ID of the player's selected pet
 * `enemyid` - The ID of the enemy's selected pet
 * `mokepones` - An array of the player's selected pet's attacks
