@@ -63,7 +63,7 @@ mokeponName.attacks.push(...attackList)
 ## Example
 In the code below, three Mokepons are created: Hipodoge, Capipepo, and Ratigueya. Attack lists are created for each Mokepon and added to their corresponding Mokepon object.
 
-```
+```js
 let hipodoge = new Mokepon('Hipodoge', 'assets/img/webp/mokepon_hipodoge.webp', 5, 'assets/img/webp/hipodoge.webp')
 let capipepo = new Mokepon('Capipepo', 'assets/img/webp/mokepon_capipepo.webp', 5, 'assets/img/webp/capipepo.webp')
 let ratigueya = new Mokepon('Ratigueya', 'assets/img/webp/mokepon_ratigueya.webp', 5, 'assets/img/webp/ratigueya.webp')
