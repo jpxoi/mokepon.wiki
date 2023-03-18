@@ -6,33 +6,33 @@ This code is for a JavaScript game that uses the HTML canvas to display the game
 Currently, there are two versions available to play. The version you choose is going to depend on your coding and basic local networking knowledge.
 
 ## Single-Player Version
-The single-player version of this game is available at [mokepon.jpxoi.com](https://mokepon.jpxoi.com).
 
-However, if you prefer to play an offline version of the game, you can [download](https://github.com/jpxoi/mokepon/tree/serverless) the GitHub code from the `serverless` branch.
+The single-player version of this game is available at https://mokepon.jpxoi.com
+
+However, if you prefer to play an offline version of the game, you can download the `Source code.zip`file of your preferred single-player version from [here](https://github.com/jpxoi/mokepon/releases).
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/2c48cd98-25fb-4a15-8696-b66679e01351/deploy-status)](https://app.netlify.com/sites/mokepon-byjpxoi/deploys)
 
 ## Multiplayer Version
+
 ### Prerequisites
-* `Code Editor` - Visual Studio Code is recommended, available at [code.visualstudio.com](https://code.visualstudio.com)
-* `NodeJS` - Available at [nodejs.org](https://nodejs.org/en)
-* `Express Framework` - Available at [expressjs.com](https://expressjs.com)
+
+* `NodeJS` - Available at https://nodejs.org/en/
+* `Express Framework` - Available at https://expressjs.com
 
 ### Process
-[Download](https://github.com/jpxoi/mokepon/tree/main) the GitHub repository from the main branch, and save it to your preferred folder. Install `NodeJS` from its official website before continuing with the process. Then, open a terminal in the folder where you saved the GitHub repository, and install the `Express Framework` via npm.
 
-```zsh
-$ npm install express --save
+To properly install the multiplayer version of this game perform the following instructions.
+
+1. Download the `Source code.zip` file of your preferred multiplayer version from [here](https://github.com/jpxoi/mokepon/releases), and save it to your preferred folder.
+2. Install `NodeJS` from its official website before continuing with the process.
+3. Open a terminal in the folder where you saved the GitHub repository, and install the `Express Framework` via npm with `$ npm install express --save`
+4. Open the `/assets/js/script.js` file with your preferred code editor, and replace the `http://Jean-Pauls-MacBook-Air.local:8080` value, with `http://<yourlocalipaddress>:8080`.
+  * To get your local IP address, open a terminal instance and run the `hostname` (MacOS and Linus) or `ipconfig` (Windows) command. You can also use your hostname, which should look like `<computername>.local`.
+5. Open a new terminal in the main folder, and run one of the following commands.
 ```
-
-Open the `/assets/js/script.js` file with your preferred code editor, and replace the `http://Jean-Pauls-MacBook-Air.local:8080` value, with `http://<yourlocalipaddress>:8080`. To get your local ip adress, open a terminal instance and run the `hostname` (MacOS and Linus) or `ipconfig` (Windows) command. You can also use your hostname, which should look something like this: `<computername>.local`.
-
-Open a new terminal in the main folder, and run one of the following commands.
-
-```zsh
-npm run start
-```
-
-```zsh
-npm node index.js
+$ npm run start
+$ npm node index.js
 ```
 
 This should initialize the server, and you should be able to access the game from any computer or phone on your local network at `http://<yourlocalipadress>:8080` or at `http://<computername>.local:8080`.
